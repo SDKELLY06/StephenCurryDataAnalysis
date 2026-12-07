@@ -17,3 +17,11 @@ CA1 Contains:
 10. Scree Plot
 11. Cumulative Explained Variance
 12. Gini Coefficient
+
+CA2 Contains:
+1. Feature Engineering
+2. Modelling
+3. Validation Evaluation
+4. Hyperparameter Tuning
+5. Deep Neural Network
+6. Model Test Set performance
